@@ -3,6 +3,7 @@ package com.alura.literalura;
 import com.alura.literalura.main.Main;
 import com.alura.literalura.repository.AuthorRepository;
 import com.alura.literalura.repository.BookRepository;
+import com.alura.literalura.service.RecommendationService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
@@ -16,6 +17,9 @@ public class LiteraluraApplication implements CommandLineRunner {
 
 	@Autowired
 	private AuthorRepository authorRepository;
+	
+	@Autowired
+	private RecommendationService recommendationService;
 
 	public static void main(String[] args) {
 		SpringApplication.run(LiteraluraApplication.class, args);
@@ -23,7 +27,7 @@ public class LiteraluraApplication implements CommandLineRunner {
 
 	@Override
 	public void run(String... args) throws Exception {
-		Main main = new Main(bookRepository, authorRepository);
+		Main main = new Main(bookRepository, authorRepository, recommendationService);
 		main.showOptions();
 	}
 }

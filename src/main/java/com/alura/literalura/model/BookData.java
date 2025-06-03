@@ -10,6 +10,12 @@ public record BookData(
         String title,
         @JsonAlias("authors") List<AuthorData> author,
         @JsonAlias("languages") List<String> language,
-        @JsonAlias("download_count") Integer download
+        @JsonAlias("download_count") Integer download,
+        Integer publicationYear,
+        List<String> genres,
+        Integer pageCount,
+        List<String> formats,
+        List<String> topics,
+        Integer readingDifficulty
 ) {
 }
