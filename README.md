@@ -114,6 +114,28 @@ _Antes de iniciar esta aplicação em seu ambiente local, será necessário real
    sudo docker-compose up -d
    ```
 
+## Funcionalidades
+
+### Funcionalidades Básicas
+- Buscar livros pelo título na API Gutendex
+- Listar todos os livros registrados no banco de dados
+- Listar todos os autores registrados
+- Consultar autores vivos em um determinado ano
+- Filtrar livros por idioma
+- Listar os 10 livros mais baixados
+
+### Novas Funcionalidades de Busca e Filtro
+- **Busca por Intervalo de Anos**: Encontre livros publicados em um período específico
+- **Busca por Gênero Literário**: Filtre livros por gêneros como romance, ficção científica, etc.
+- **Busca por Número de Páginas**: Encontre livros com base no seu tamanho (número de páginas)
+- **Busca por Formato**: Filtre livros disponíveis em formatos específicos (PDF, EPUB, etc.)
+- **Busca por Nível de Dificuldade**: Encontre livros classificados por nível de dificuldade de leitura
+- **Busca por Tópico/Assunto**: Filtre livros por temas específicos
+- **Busca Avançada**: Combine múltiplos critérios para uma pesquisa refinada
+- **Sistema de Recomendação**: Encontre livros similares baseados em autor e gênero
+- **Top Livros por Gênero**: Veja os livros mais populares dentro de um gênero específico
+- **Livros Recentemente Adicionados**: Descubra as adições mais recentes ao repositório
+
 
 
 <!-- USAGE EXAMPLES -->
@@ -134,6 +156,15 @@ _Antes de iniciar esta aplicação em seu ambiente local, será necessário real
 - [x] Consulta JPQL para obter autores vivos em um ano específico
 - [x] Consulta JPQL todos os livros por idioma
 - [x] Listar os 10 livros mais baixados
+- [x] Busca por intervalo de anos
+- [x] Busca por gênero literário
+- [x] Busca por número de páginas
+- [x] Busca por formato disponível
+- [x] Busca por nível de dificuldade
+- [x] Busca por tópico/assunto
+- [x] Busca avançada com múltiplos critérios
+- [x] Sistema de recomendação de livros similares
+- [x] Ranking de livros por gênero
 
 
 
